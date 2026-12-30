@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Addmission Form</title>
+</head>
+<body>
+   <center><h1>ADDMISSION FORM</h1></center> 
+   
+   <center>
+    <form method="post">
+        <fieldset>
+        <legend>Persnoal Information</legend>
+        <label for="Student Name">Student Name:</label>
+        <input type="Name" placeholder="Enter Your Name"> <br> <br>
+
+        <label for="Father Name">Father Name:</label> 
+        <input type="Name" placeholder="Enter Your Father Name"> <br> <br>
+
+        <label for="Date of Birth">Date of Birth:</label>
+        <input type="Date"> <br> <br>
+
+        <label>Gender</label>
+        <input type="radio" name="Gender" value="Male">
+        <label for="Male">Male</label>
+        <input type="radio" name="Gender" value="Female">
+        <label for="Female">Female</label>
+
+        <br><br>
+
+        <label for="Cnic">CNIC:</label>
+        <input type="text" placeholder="xxxxx-xxxxxxx-x">
+        </fieldset>
+
+        <fieldset>
+            <legend>Contact Information</legend>
+            <label for="email">Email:</label>
+            <input type="email" placeholder="Enter Your Email">
+
+        <br> <br>
+
+            <label for="Phone">Phone NO:</label>
+            <input type="Phone no" placeholder="03xxxxxxxxx">
+
+        <br><br>
+
+            <label for="Address">Address:</label>
+            <input type="Address" placeholder="">
+
+        </fieldset>
+
+        <fieldset>
+            <legend>Education Information</legend>
+            <label for="Education">Education:</label>
+            <select name="Education">
+                <option value="Matriculation">Matriculation</option>
+                <option value="Intermediate">Intermediate</option>
+                <option value="Graduation">Graduation</option>
+                <option value="Bacherlors">Bacherlors</option>
+            </select>
+            <br><br>
+
+            <label for="Institute">Institute</label>
+            <input type="text" placeholder="Enter Your Institute">
+            <br><br>
+
+            <label for="Percentage">Percentage</label>
+            <input type="number" name="percentage" min="50" max="100" placeholder="Enter percentage" >
+        </fieldset>
+
+        <fieldset>
+            <legend>Course Information</legend>
+            <label for="Select Course">Select Course</label>
+            <select name="Course" id="">
+                <option value="" disabledselected>Select Course</option>
+                <option >Web development</option>
+                <option >Graphics</option>
+                <option >UI,UX</option>
+            </select>
+            <br><br>
+
+            <label for="Skills">Skills</label>
+            <input type="Checkbox" value="HTML">
+            <label for="HTML">HTML</label>
+            <br>
+
+            <input type="checkbox" value="CSS">
+            <label for="CSS">CSS</label>
+
+            <br><br>
+        </fieldset>
+
+        <fieldset>
+            <legend>Upload Decument</legend>
+
+            <label for="photo">Upload Photo</label>
+            <input type="file" name="photo" accept="image/*">
+            <br><br>
+
+            <label for="Document">Document</label>
+            <input type="file" name="file" accept=".pdf,.doc,.docx">
+        </fieldset>
+
+        <fieldset>
+            <legend>Additional Information</legend>
+            <label for="color">Choose Fav color</label>
+            <input type="color" name="color">
+            <br><br>
+        </fieldset>
+
+        
+            <input type="checkbox" name="terms" required>
+            <label for="terms">I agree the terms and conditions</label>
+
+            <br><br>
+
+            <input type="submit" value="submit"> &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 
+
+            <input type="reset" value="reset">
+        
+    </center>
+    </form>
+   
+
+
+</body>
+</html>
